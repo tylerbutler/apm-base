@@ -1,5 +1,11 @@
 # apm-base changelog
 
+## Unreleased
+
+### Changed
+
+- Update the Unslop writing rules.
+
 ## v0.2.6 - 2026-11-27
 
 ### Fixed

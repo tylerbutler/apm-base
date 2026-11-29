@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-11-27T06:18:30.965766+00:00'
+generated_at: '2026-11-29T18:46:13.776018+00:00'
 apm_version: 0.39.1
 manifest_targets:
 - copilot
@@ -63,7 +63,7 @@ dependencies:
 - repo_url: cursor/plugins
   name: unslop
   host: github.com
-  resolved_commit: 3dbd22ff12742fb28c9700b9760baa29ed41dc13
+  resolved_commit: 4d5593ed7f5d978ab643800443aad3d8c131d289
   version: unknown
   virtual_path: pstack/skills/unslop
   is_virtual: true
@@ -74,8 +74,8 @@ dependencies:
   - .agents/skills/unslop/SKILL.md
   deployed_file_hashes:
     .agents/skills/unslop/LICENSE: sha256:bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e
-    .agents/skills/unslop/SKILL.md: sha256:ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f
-  content_hash: sha256:342ca2c99287f9e58e9ee3070d15c43e746d4e8487203df03e0060462a15de69
+    .agents/skills/unslop/SKILL.md: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+  content_hash: sha256:196f4cd36109c35ca1ab51b38bd177d7980865e945aa0f5f00dfd3ac46e0a080
   carried_licenses:
   - path: LICENSE
     source: pstack/LICENSE
@@ -190,19 +190,25 @@ dependencies:
   materialization_repo_url: JuliusBrussee/caveman
   name: caveman-commit
   host: github.com
-  resolved_commit: b4ee71d557d96e3cbc14f88fa6e953a1362865f5
+  resolved_commit: a8c62ab1661162dab985d7a0473a1d0ee122624c
   version: unknown
   virtual_path: skills/caveman-commit
   is_virtual: true
   package_type: claude_skill
   deployed_files:
   - .agents/skills/caveman-commit
+  - .agents/skills/caveman-commit/LICENSE
   - .agents/skills/caveman-commit/README.md
   - .agents/skills/caveman-commit/SKILL.md
   deployed_file_hashes:
+    .agents/skills/caveman-commit/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
     .agents/skills/caveman-commit/README.md: sha256:a2e82924b487fc1845114c247b47c2d3c2d1bd60f90bbfa60e9831319eb964fa
     .agents/skills/caveman-commit/SKILL.md: sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193
   content_hash: sha256:219aee9498d18a05866f986566c630292d8ea26c8a94e8cb9c014f544be3be2d
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 deployments:
 - kind: project-relative
   target: copilot
@@ -213,6 +219,15 @@ deployments:
   - juliusbrussee/caveman/skills/caveman-commit
   active_owner: juliusbrussee/caveman/skills/caveman-commit
   content_hash: null
+- kind: project-relative
+  target: copilot
+  value: .agents/skills/caveman-commit/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - juliusbrussee/caveman/skills/caveman-commit
+  active_owner: juliusbrussee/caveman/skills/caveman-commit
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
 - kind: project-relative
   target: copilot
   value: .agents/skills/caveman-commit/README.md
@@ -752,7 +767,7 @@ deployments:
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
-  content_hash: sha256:ccab208e315ce05e2fab8eeee2f7879f1289b5c6844840b2d307adf31c79144f
+  content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
 - kind: project-relative
   target: copilot
   value: .github/instructions/use-ste.instructions.md
