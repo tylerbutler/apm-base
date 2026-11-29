@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-11-29T19:11:08.678569+00:00'
+generated_at: '2026-11-29T19:35:57.740190+00:00'
 apm_version: 0.39.1
 manifest_targets:
 - copilot
@@ -452,7 +452,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:77d434e3b207f74a0b5e1e9d62e210d484714ff331351de0b272df1fe242886e
+  content_hash: sha256:215b20e7fc9e09fd2315de2ec0dd0a647e88d45912e210da32c34a9ce9f9a53c
 - kind: project-relative
   target: copilot
   value: .agents/skills/security-audit
@@ -809,7 +809,7 @@ local_deployed_files:
 local_deployed_file_hashes:
   .agents/skills/humanizer/LICENSE: sha256:4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96
   .agents/skills/humanizer/SKILL.md: sha256:14fc8a965b6e0a8dc100ba4dffeab55cb94bbac112abbde7e014d5c15a35c202
-  .agents/skills/prose-banlist/SKILL.md: sha256:77d434e3b207f74a0b5e1e9d62e210d484714ff331351de0b272df1fe242886e
+  .agents/skills/prose-banlist/SKILL.md: sha256:215b20e7fc9e09fd2315de2ec0dd0a647e88d45912e210da32c34a9ce9f9a53c
   .agents/skills/storytelling/SKILL.md: sha256:68a7dfe08ba69c59af66b28d2d9f3344eb97dc7f4eb096cae41f98abcc4ea23e
   .github/instructions/use-ste.instructions.md: sha256:c9efaa592eeb974cd97425d428acaeb415212edeb6821a333786c291951a403a
   .github/prompts/create-pr.prompt.md: sha256:5fcb1b64247130aec3a0ebd114ae6d127de44f7e824087033c468d8debb593a2
