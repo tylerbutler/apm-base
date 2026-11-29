@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-11-29T18:46:13.776018+00:00'
+generated_at: '2026-11-29T19:11:08.678569+00:00'
 apm_version: 0.39.1
 manifest_targets:
 - copilot
@@ -776,7 +776,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:686d7f6f6172dd5c238371076383b2f67c0f4937465e6e53633936d294c9adbc
+  content_hash: sha256:c9efaa592eeb974cd97425d428acaeb415212edeb6821a333786c291951a403a
 - kind: project-relative
   target: copilot
   value: .github/prompts/create-pr.prompt.md
@@ -811,6 +811,6 @@ local_deployed_file_hashes:
   .agents/skills/humanizer/SKILL.md: sha256:14fc8a965b6e0a8dc100ba4dffeab55cb94bbac112abbde7e014d5c15a35c202
   .agents/skills/prose-banlist/SKILL.md: sha256:77d434e3b207f74a0b5e1e9d62e210d484714ff331351de0b272df1fe242886e
   .agents/skills/storytelling/SKILL.md: sha256:68a7dfe08ba69c59af66b28d2d9f3344eb97dc7f4eb096cae41f98abcc4ea23e
-  .github/instructions/use-ste.instructions.md: sha256:686d7f6f6172dd5c238371076383b2f67c0f4937465e6e53633936d294c9adbc
+  .github/instructions/use-ste.instructions.md: sha256:c9efaa592eeb974cd97425d428acaeb415212edeb6821a333786c291951a403a
   .github/prompts/create-pr.prompt.md: sha256:5fcb1b64247130aec3a0ebd114ae6d127de44f7e824087033c468d8debb593a2
   .github/prompts/merge-upstream.prompt.md: sha256:bf990755d11f1e73610d9cde3b656aa175c7f63cdd8d069158302c6496a5b77e
