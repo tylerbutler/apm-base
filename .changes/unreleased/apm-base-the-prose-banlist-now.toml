@@ -1,3 +1,0 @@
-package = "apm-base"
-kind = "Changed"
-body = 'The prose banlist now flags "that matters", "fail closed", and "fail open".'

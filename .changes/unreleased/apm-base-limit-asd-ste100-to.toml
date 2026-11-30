@@ -1,3 +1,0 @@
-package = "apm-base"
-kind = "Changed"
-body = "Limit ASD-STE100 to copy that calls for a neutral voice, such as reference documentation and technical instructions."
